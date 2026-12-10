@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/recent-grad-resume-template?ref=github)
 
-![Recent Grad Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20963-fb3a-704a-9698-a7d9982acaf3/1796248157570.webp)
+![Recent Grad Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a20963-fb3a-704a-9698-a7d9982acaf3/1796248157570.webp)
 
 [Download the sample PDF](recent-grad-resume-template.pdf)
 
