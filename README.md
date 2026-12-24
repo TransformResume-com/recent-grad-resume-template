@@ -16,6 +16,14 @@ A one-page A4 resume in a classic serif style for recent graduates and first-tim
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+A one-page A4 resume in a classic serif style for recent graduates and first-time job seekers.
+
+## Keywords
+
+Recent Grad resume template, Recent Grad resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
